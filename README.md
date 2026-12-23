@@ -104,3 +104,6 @@ Please see [example][LINE].
 4. Push to the branch (`git push origin new-feature`).
 5. Create new Pull Request.
 
+## More from the author
+
+[konturek.dev](https://konturek.dev): iPhone and iPad apps that are good with numbers.
